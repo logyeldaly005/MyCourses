@@ -1,0 +1,230 @@
+body {
+            font-family: 'Cairo', sans-serif; /* استخدام خط "Cairo" */
+            background-color: #f4f1ea; /* لون خلفية الصفحة */
+            margin: 0;
+            padding: 0;
+            text-align: center; /* توسيط المحتوى */
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); /* إضافة ظل خفيف للنص */
+            color: #333; /* لون النص العام */ 
+        }
+        /* تنسيق شريط التنقل الرئيسي */
+nav {
+    display: flex; /* استخدام Flexbox لترتيب العناصر بشكل أفقي */
+    width: 88%; /* عرض 88% لواجهة الصفحة */
+    justify-content: space-between; /* توزيع المسافة بين الشعار وعناصر التنقل */
+    align-items: center; /* محاذاة العناصر عموديًا في المنتصف */
+    margin: 0 auto; /* توسيط عنصر التنقل أفقيًا */
+    padding: 0 5rem; /* هوامش داخلية أفقية */
+    background-color: #fff; /* لون خلفية أبيض */
+    height:125px;/* ارتفاع الواجهة*/
+}
+ body {
+        background-color:#e0d8de;
+        margin :0;
+    }
+h1{
+    font-size:50px;}
+
+/* تنسيق حاوية الشعار داخل عنصر التنقل */
+nav .logo {
+    display: flex; /* استخدام Flex لترتيب محتويات الشعار */
+    font-size: 2rem; /* حجم خط كبير لجعل الشعار بارزًا */
+    align-items: center; /* محاذاة النص عموديًا */
+}
+           
+/* تنسيق نص الشعار */
+nav .logo h1 {
+    font-family:Arial, Helvetica, sans-serif;
+    color:  rgb(61, 40, 70);
+    
+}
+
+/* تنسيق حاوية عناصر التنقل */
+nav .nav-items {
+    display: flex; /* عرض العناصر بشكل أفقي */
+    list-style-type: none; /* إزالة النقط من قائمة العناصر */
+    
+}
+
+/* تنسيق كل عنصر فردي داخل قائمة التنقل */
+nav .nav-items .nav-item {
+    padding: 8px 8px; /* مسافة أفقية بين كل عنصر وآخر */
+}
+
+/* تنسيق الروابط داخل عناصر التنقل */
+nav .nav-link {
+    text-decoration: none; /* إزالة الخط السفلي من الرابط */
+    color: #86775f; /* لون أساسي للرابط */
+    font-size: 16px; /* حجم خط قياسي */
+}
+nav .nav-link2 {
+    text-decoration: none; /* إزالة الخط السفلي من الرابط */
+     color: #fff; /* لون أساسي للرابط */
+    font-size: 16px; /* حجم خط قياسي */
+}
+
+/* تأثير التمرير (hover) على روابط التنقل */
+nav .nav-link:hover {
+    color: #4f4638; /* تغيير اللون عند التمرير لزيادة التفاعل */
+}
+.mindiv{
+    max-width: 700px; /* أقصى عرض للمربع */
+            margin: 50px auto 30px auto; /* توسيطه في الصفحة */
+            background-color: #fff; /* خلفية بيضاء للصندوق */
+            padding: 30px;
+            border-bottom: 15px solid transparent; /* حافة سفلية شفافة (ربما للتزيين) */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* ظل للصندوق */
+            text-align: center; /* توسيط النص داخل الصندوق */
+            height:500px;
+}
+p{
+    margin-bottom: 40px;
+}
+.cntr{
+    margin-top:40px ;
+    font-size: 40px;
+}
+.hd{
+    margin-bottom: 50px;
+    font-size: 25px;
+    color: rgb(112, 73, 130);
+
+}
+.text{
+    color:rgb(112, 73, 130);
+    font-weight:bolder;
+    font-size: 50px;
+    text-align: center;
+    
+    
+}
+table {
+  width: 80%;
+  height: 400px;
+  margin :  auto ;
+  background-color: white;
+}
+th{
+    background-color:rgb(112, 73, 130) ;
+    color : white;
+    font-size: x-large;
+}
+tr:hover{
+    background-color: #9f8966;
+}
+th,td {
+    text-align: center;
+    padding :10px ;
+}
+table,th,td{
+    
+    border-collapse: collapse;
+}
+p{
+    text-align: center;
+    color:rgb(30, 21, 34);
+}
+.div1 {
+            max-width: 700px; /* أقصى عرض للمربع */
+            margin: 50px auto 30px auto; /* توسيطه في الصفحة */
+            background-color: #fff; /* خلفية بيضاء للصندوق */
+            padding: 30px;
+            border-bottom: 15px solid transparent; /* حافة سفلية شفافة (ربما للتزيين) */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* ظل للصندوق */
+            text-align: center; /* توسيط النص داخل الصندوق */
+            height:600px;
+}
+p{
+    font-size: 50px;
+    margin :0 0 12px 0;
+    font-weight: bolder;
+    color:rgb(112, 73, 130);
+}
+.btn{
+    margin-top: 17px;
+    font-size: 25px;
+    color:#fff;
+    border-radius: 5px;
+    width:250px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border:none;
+    background-color:rgb(138, 99, 156) ;
+    
+    
+}
+.btn:hover{
+    background-color: rgb(172, 144, 185) ;
+}
+               
+                 .grp{
+                    margin-bottom: 20px;
+
+                 }
+                 form{
+                    font-size: 20px;
+                 }
+                 label {
+                    display:block;
+                    margin-bottom: 7px;
+                 }
+                 input, textarea{
+                    
+                    padding: 12px;
+                 }
+
+h5{
+    font-size: 12px;
+}
+h3{
+    font-size: 25px;
+}
+
+.div2 {
+            max-width: 700px; /* أقصى عرض للمربع */
+            margin: 50px auto 30px auto; /* توسيطه في الصفحة */
+            background-color: #fff; /* خلفية بيضاء للصندوق */
+            padding: 30px;
+            border-bottom: 15px solid transparent; /* حافة سفلية شفافة (ربما للتزيين) */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* ظل للصندوق */
+            text-align: center; /* توسيط النص داخل الصندوق */
+            height:700px;
+}
+p{
+    font-size: 50px;
+    margin :0 0 12px 0;
+    font-weight: bolder;
+    color:rgb(112, 73, 130);
+}
+.btn{
+    margin-top: 17px;
+    font-size: 25px;
+    color:#fff;
+    border-radius: 5px;
+    width:250px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border:none;
+    background-color:rgb(138, 99, 156) ;
+    
+    
+}
+.btn:hover{
+    background-color: rgb(172, 144, 185) ;
+}
+               
+                 .grp{
+                    margin-bottom: 20px;
+
+                 }
+                 form{
+                    font-size: 20px;
+                 }
+                 label {
+                    display:block;
+                    margin-bottom: 7px;
+                 }
+                 input, textarea{
+                    
+                    padding: 12px;
+                 }
